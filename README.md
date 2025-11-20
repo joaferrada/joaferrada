@@ -96,7 +96,7 @@
 
 ###
 
-<p align="left">🔹 Profundizando en Spring Framework y Spring Boot<br>🔹 Servicios de AWS (EC2, S3, Lambda, RDS)<br>🔹 Metodologías ágiles y mejores prácticas de desarrollo<br>🔹 Arquitecturas de microservicios<br>🔹 Containerización con Docker<br>🔹 .Net🔹 C#</p>
+<p align="left">🔹 Profundizando en Spring Framework y Spring Boot<br>🔹 Servicios de AWS (EC2, S3, Lambda, RDS)<br>🔹 Metodologías ágiles y mejores prácticas de desarrollo<br>🔹 Arquitecturas de microservicios<br>🔹 Containerización con Docker<br>🔹 .Net<br>🔹 C#</p>
 
 ###
 
